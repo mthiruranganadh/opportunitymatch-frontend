@@ -15,7 +15,7 @@ export default async function HomePage() {
         {user ? (
           <div className="flex items-center gap-3">
             <div className="flex items-center gap-2 text-sm font-medium text-slate-700">
-              <UserButton afterSignOutUrl="/" />
+              <UserButton />
               <span className="hidden sm:inline">Change account</span>
             </div>
             <SignOutButton redirectUrl="/">
