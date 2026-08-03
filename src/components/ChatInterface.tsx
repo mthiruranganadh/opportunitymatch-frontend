@@ -223,7 +223,8 @@ export function ChatInterface({ userId = "student" }: ChatInterfaceProps) {
         throw new Error("NEXT_PUBLIC_API_URL is not configured.");
       }
 
-      const response = await fetch(`${apiUrl}/chat`, {
+      const apiBaseUrl = apiUrl.replace(/\/+$/, "");
+      const response = await fetch(`${apiBaseUrl}/chat`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
