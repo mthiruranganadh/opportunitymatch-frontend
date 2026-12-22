@@ -357,6 +357,7 @@ export function ChatInterface() {
         throw new Error("NEXT_PUBLIC_API_URL is not configured.");
       }
 
+<<<<<<< HEAD
       // Obtain verified Clerk token
       const token = await getToken();
       const apiBaseUrl = apiUrl.replace(/\/+$/, "");
@@ -368,6 +369,9 @@ export function ChatInterface() {
         headers["Authorization"] = `Bearer ${token}`;
       }
 
+=======
+      const apiBaseUrl = apiUrl.replace(/\/+$/, "");
+>>>>>>> b69b937495750ec66a745f01200f28addfce1869
       const response = await fetch(`${apiBaseUrl}/chat`, {
         method: "POST",
         headers,
